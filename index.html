@@ -43,6 +43,18 @@ a{color:inherit}
 .lead{color:var(--soft);max-width:62ch;margin:0 0 28px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--acc);color:var(--accink);font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--ink);border:2px solid currentColor}
+.btn,.svc button,.chips button,.ask button,nav .links a{transition:background-color .18s,color .18s,border-color .18s,transform .18s,box-shadow .18s}
+@media (hover:hover){
+.btn:hover{background:#e8650a;transform:translateY(-2px);box-shadow:0 8px 18px -8px rgba(232,101,10,.7)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg);border-color:var(--ink);box-shadow:none}
+.svc button:hover{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.svc.top button:hover{color:var(--accink)}
+.chips button:hover{border-color:var(--acc);background:var(--me)}
+.ask button:hover{background:#e8650a;transform:scale(1.06)}
+nav .links a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.faq summary:hover{color:var(--acc)}
+}
+.btn:active,.svc button:active,.ask button:active{transform:translateY(0) scale(.97)}
 .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .js-only{display:none}
 .js .js-only{display:revert}
