@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khulumadigital.co.zw/sitemap.xml
